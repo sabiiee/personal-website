@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />  
+  <title>Mohammad Sabith P | Personal Website</title>
+  <link rel="stylesheet" href="style.css" />     
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Mohammad Sabith P</h1>
+      <p>Cybersecurity Student | Offensive Security Enthusiast | Frontend Developer</p>
+      <nav>
+        <ul>
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#awards">Awards</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h2>Welcome to My Website</h2>
+      <p>Explore my projects, skills, and contact information below.</p>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      Hi! I'm Mohammad Sabith, an enthusiastic cybersecurity student and aspiring offensive security professional. 
+      Skilled in network scanning, web application testing, and building CTF machines. 
+      Also proficient in programming and frontend development using HTML, CSS, and JavaScript. 
+      Seeking opportunities to apply technical skills in a challenging environment and grow in the field of cybersecurity.
+    </p>
+  </section>
+
+  <section id="services" class="services">
+    <h2>Services</h2>
+    <div class="service-list">
+      <div class="service">
+        <h3>Penetration Testing</h3>
+        <p>Performing web and network vulnerability assessments and penetration tests.</p>
+      </div>
+      <div class="service">
+        <h3>Web Development</h3>
+        <p>Building responsive and modern websites using HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="service">
+        <h3>CTF Machine Design</h3>
+        <p>Creating educational and vulnerable environments for cybersecurity training.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Web Application Penetration Testing</li>
+      <li>Network Scanning & Vulnerability Assessment</li>
+      <li>CTF Machine Development (VulnHub-style)</li>
+      <li>HTML, CSS, JavaScript (Frontend Development)</li>
+      <li>Burp Suite, Nmap, Metasploit Framework</li>
+    </ul>
+  </section>
+
+  <section id="awards" class="awards">
+    <h2>Awards</h2>
+    <div class="award-card">
+      <h3>Operation Cipher CTF 2.0</h3>
+      <p class="award-meta">Organized by RedTeam Hacker Academy</p>
+      <ul class="award-highlights">
+        <li>Designed and hosted a CTF event with 10+ challenges covering web exploitation, OSINT, privilege escalation, and cryptography.</li>
+        <li>Simulated realistic vulnerabilities including SQLi, LFI, misconfigured CRON jobs, and malware implants.</li>
+        <li>Focused on hands-on learning — participants gained practical experience in real-world attack scenarios and mitigation strategies.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Phishing Awareness Tool</h3>
+      <p>Created a simulation environment for testing phishing awareness among users.</p>
+    </div>
+    <div class="project">
+      <h3>CTF Machine Development</h3>
+      <p>Designed vulnerable machines for penetration testing and training purposes.</p>
+    </div>
+    <div class="project">
+      <h3>Personal Portfolio</h3>
+      <p>This website — a simple, elegant showcase of my skills and projects.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+
+    <div class="contact-info">
+      <p><strong>Email:</strong> <a href="mailto:mohammadsabithp1@gmail.com">mohammadsabithp1@gmail.com</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+919207601108">+91 9207601108</a></p>
+    </div>
+
+    <form id="contact-form">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Mohammad Sabith P | All Rights Reserved</p>
+  </footer>
+
+  <!-- ✅ Load EmailJS library first -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+  <!-- ✅ Then load your custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
